@@ -1,0 +1,32 @@
+[versions]
+lombok = "1.18.38"
+gson = "2.13.1"
+
+lwjgl = "3.4.3"
+
+libgdx = "1.13.1"
+spine = "4.2.5"
+
+thingl = "0.1.1-SNAPSHOT"
+audiomixer = "2.3.0-SNAPSHOT"
+commons = "1.9.2"
+
+[libraries]
+projectlombok-lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+google-gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+
+lwjgl-base = { module = "org.lwjgl:lwjgl", version.ref = "lwjgl" }
+lwjgl-opengl = { module = "org.lwjgl:lwjgl-opengl", version.ref = "lwjgl" }
+lwjgl-glfw = { module = "org.lwjgl:lwjgl-glfw", version.ref = "lwjgl" }
+
+gdx-base = { module = "com.badlogicgames.gdx:gdx", version.ref = "libgdx" }
+gdx-backend = { module = "com.badlogicgames.gdx:gdx-backend-lwjgl3", version.ref = "libgdx" }
+gdx-box2d = { module = "com.badlogicgames.gdx:gdx-box2d", version.ref = "libgdx" }
+
+gdx-spine = { module = "com.esotericsoftware.spine:spine-libgdx", version.ref = "spine" }
+
+raphimc-thingl = { module = "net.raphimc:thingl", version.ref = "thingl" }
+raphimc-audiomixer = { module = "net.raphimc:audio-mixer", version.ref = "audiomixer" }
+
+commons-animations = { module = "net.lenni0451.commons:animation", version.ref = "commons" }
+commons-core = { module = "net.lenni0451.commons:core", version.ref = "commons" }
